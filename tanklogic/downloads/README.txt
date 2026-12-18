@@ -1,7 +1,7 @@
 TankLogic desktop downloads
 ===========================
 
-macOS:   TankLogic-2.4.11-macOS.dmg
+macOS:   TankLogic-2.5.0-macOS.dmg
 Windows: TankLogic-2.5.0-Windows.exe
 
 Windows installer is built on Windows with:
